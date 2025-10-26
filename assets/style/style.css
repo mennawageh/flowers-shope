@@ -20,7 +20,16 @@ body {
 .dark-mood{
     background-color: #0e0d0d;
     color: #f8f8f8;
+
 }
+.dark_mood_bottton button{
+    background-color: transparent;
+    color: #0e0d0d;
+    border: none;
+
+
+}
+
 header{
     width: 100%;
     position: relative;
