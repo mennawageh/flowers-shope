@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosebud</title>
+  <link rel="stylesheet" href="assets\script\bootstrap.bundle.min.js">
+  <link rel="stylesheet" href="assets\style\bootstrap.min.css">
+  <script src="https://kit.fontawesome.com/3ecac615bb.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="assets\style\style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg   ">
+      <div class="container-fluid ">
+        <a class="navbar-brand" href="#">
+          <img src="assets\imges\logo.png" alt=".." width="120px">
+        </a>
+        <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon "></span>
+        </button>
+        <div class="collapse navbar-collapse " id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto  mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                HOME
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                PAGES
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                PORTFOLIO
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                BLOG
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                SHOP
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                ELEMENTS
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+              </ul>
+            </li>
+            <li calss="dark_mood_bottton">
+              <button type="button" onclick="darkMood()"><i class="fa-solid fa-moon"></i></button>
+
+            </li>
+            <li class="nav-item2">
+              <button class="btn " type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling"
+                aria-controls="offcanvasScrolling"><i class="fa-solid fa-bars  "></i></button>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <div class="offcanvas offcanvas-end" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1"
+      id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+      <div class="offcanvas-header">
+
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <img src="assets\imges\img02.png" class="offcanvas-title mt-4 mb-4  ms-4 " id="offcanvasScrollingLabel">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p>
+        <p>
+          Adress: Juniper Vally 17, New York<br>
+          Phone 1: +246/ 167 – 1468<br>
+          Phone 2: +246/ 569-42696<br>
+          E-mail : rosebud@qodeinteractive.com
+        </p>
+        <div class="icon_container mt-4 mb-4  ms-4">
+          <a href=""><i class="fa-brands fa-facebook-f fa-lg "></i></a>
+          <a href=""> <i class="fa-brands fa-twitter   fa-lg"></i></i></a>
+          <a href=""> <i class="fa-brands fa-linkedin-in  fa-lg "></i></i></a>
+
+
+        </div>
+      </div>
+    </div>
+
+
+
+    <div id="carouselExampleCaptions" class="carousel  slide ">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets\imges\img12.jpg" class="d-block col-12 " alt="...">
+          <div class="carousel-caption d-md-block">
+            <h3>Welcome to Rosebud</h3>
+            <h1>TIME TO BLOSSOM to </h1>
+            <p>A simply gorgeous WordPress theme packed with everything you will need to create a delightful website for
+              your flower shop or florist business quickly and with ease.</p>
+            <div>
+              <button type="button" class="button">READ MORE</button>
+              <button type="button" class="button2">READ MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets\imges\img15.jpg" class="d-block " alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Welcome to Rosebud</h3>
+            <h5>BERFECT BOUQUET</h5>
+            <p>A simply gorgeous WordPress theme packed with everything you will need to create a delightful website for
+              your flower shop or florist business quickly and with ease.</p>
+            <div>
+              <button type="button" class="button">READ MORE</button>
+              <button type="button" class="button2">READ MORE</button>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets\imges\img14.jpg" class="d-block " alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h3>Welcome to Rosebud</h3>
+            <h5>FLORIST'S DREAM</h5>
+            <p>A simply gorgeous WordPress theme packed with everything you will need to create a delightful website for
+              your flower shop or florist business quickly and with ease.</p>
+            <div class="carousel_bnt">
+              <button type="button" class="button">READ MORE</button>
+              <button type="button" class="button2">READ MORE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+  </header>
+  <section class="sec1 container ">
+    <div class="row">
+      <div class="col-xl-4">
+        <img src="assets\imges\img05.png" alt="...">
+        <div>
+          <h5 class="mt-4 mb-4">READY TO BE IMPRESSED</h5>
+          <P>Lorem ipsum dolor sit, amet consectetur adipisicing elit. perferendis sed quam nesciunt aut.</P>
+        </div>
+      </div>
+      <div class="col-xl-4">
+        <img src="assets\imges\img06.png" alt="">
+        <div>
+          <h5 class="mt-4 mb-4">POWERFUL SOLUTION</h5>
+          <P>Lorem ipsum dolor sit, amet consectetur adipisicing elit. perferendis sed quam nesciunt aut.</P>
+        </div>
+      </div>
+      <div class="col-xl-4">
+        <img src="assets\imges\img07.png" alt="">
+        <div>
+          <h5 class="mt-4 mb-4">LEADERS OF TOMRROW</h5>
+          <P>Lorem ipsum dolor sit, amet consectetur adipisicing elit. perferendis sed quam nesciunt aut.</P>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec2">
+    <div>
+      <h4 class="mb-3">Wonderful gift</h4>
+      <h1 class="mb-5">Our wonderful arrangements</h1>
+    </div>
+    <div class="row">
+
+      <div class="card col-xl-3 col-lg-6 col-md-6 col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img08.jpg" class="card-img-top" alt="Orange Silk">
+          <div class="overlay">
+            <button class="btn btn-primary">ADD TO CART</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Orange Silk</h5>
+          <p class="card-text">$300</p>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3 col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img09.jpg" class="card-img-top" alt="Dark Forest">
+          <div class="overlay">
+            <button class="btn btn-primary">READ MORE</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Dark Forest</h5>
+          <p class="card-text">$250</p>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3  col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img10.jpg" class="card-img-top" alt="Pearl Roses">
+          <div class="overlay">
+            <button class="btn btn-primary">ADD TO CART</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Pearl Roses</h5>
+          <p class="card-text"><del>$125</del> $100</p>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3 col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img11.jpg" class="card-img-top" alt="Rustic Decor">
+          <div class="overlay">
+            <button class="btn btn-primary">ADD TO CART</button>
+          </div>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Rustic Decor</h5>
+          <p class="card-text">$350</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec3 row">
+    <div class="col-xl-3 col-md-6  col-sm-12 ">
+      <h1>86</h1>
+      <h5> Blog posts</h5>
+    </div>
+    <div class="col-xl-3 col-md-6  col-sm-12 ">
+      <h1>25</h1>
+      <h5>Happy clients </h5>
+
+    </div>
+    <div class="col-xl-3 col-md-6  col-sm-12 ">
+      <h1>17</h1>
+      <h5>Web awards </h5>
+    </div>
+    <div class="col-xl-3 col-md-6  col-sm-12 ">
+      <h1> 98</h1>
+      <h5>Flower sorts </h5>
+
+
+    </div>
+
+
+  </section>
+  <section class="sec4 row d-flex justify-content-center align-items-center flex-wrap">
+
+    <div class="text col-xl-6  col-sm-12 p-5 ">
+      <img src="assets\imges\img13.png" alt=".." class="img-fluid ">
+      <h5 class="mb-4  ">Wonderful gift</h5>
+      <h2 class="mb-3 ">A perfect spot</h2>
+      <p class="mb-4 mt-3" style="width: 90%;">Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem
+        quis bibe ndum auctor, nisi elit conse quat ipsu. Proin gravida nibh vel velit auctor ali quet. Aen ean sol lici
+        tudin, lorem quis biben dum.</p>
+      <button type="button" class="button3 mt-5">READ MORE</button>
+
+    </div>
+    <div class="col-xl-6  col-sm-12  p-4">
+      <img src="assets\imges\img14.jpg" alt="...." class="img-fluid w-100">
+    </div>
+  </section>
+  <section class="sec5">
+    <div id="textCarousel2" class="carousel slide   mt-5   " data-bs-ride="carousel">
+
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#textCarousel2" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#textCarousel2" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#textCarousel2" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+
+      <div class="carousel-inner  ">
+        <div class="carousel-item active">
+          <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+            <div class="text-center">
+              <h3>Testimonials</h3>
+              <h1>AN EXPERIENCE DELIVERED</h1>
+              <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibe ndum auctor, nisi
+                elit conse quat ipsu. Proin gravida nibh vel velit auctor aliquet. </p>
+              <h4>HELEN MALONE</h4>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+            <div class="text-center">
+              <h3>Testimonials</h3>
+              <h1>AN EXPERIENCE DELIVERED</h1>
+              <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibe ndum auctor, nisi
+                elit conse quat ipsu. Proin gravida nibh vel velit auctor aliquet. </p>
+              <h4>HELEN MALONE</h4>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="d-flex justify-content-center align-items-center" style="height: 300px;">
+            <div class="text-center">
+              <h3>Testimonials</h3>
+              <h1>AN EXPERIENCE DELIVERED</h1>
+              <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibe ndum auctor, nisi
+                elit conse quat ipsu. Proin gravida nibh vel velit auctor aliquet. </p>
+              <h4>HELEN MALONE</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#textCarousel2" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#textCarousel2" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  <section class="sec6 d-flex justify-content-center align-items-center flex-wrap">
+    <div>
+      <h4 class="mb-3">Wonderful gift</h4>
+      <h1 class="mb-5">our team of experts</h1>
+    </div>
+    <div class="team row d-flex justify-content-center align-items-center flex-wrap">
+
+      <div class="card col-xl-3 col-lg-6 col-md-6 col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img17.jpg" class="card-img-top" alt="mason robinson">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">mason robinson</h5>
+          <p class="card-text">Florist</p>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f "></i></a>
+            <a href=""> <i class="fa-brands fa-twitter "></i></i></a>
+            <a href=""> <i class="fa-brands fa-linkedin-in "></i></i></a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3 col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img18.jpg" class="card-img-top" alt="Amber Green">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Amber Green</h5>
+          <p class="card-text">Designer</p>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f "></i></a>
+            <a href=""> <i class="fa-brands fa-twitter "></i></i></a>
+            <a href=""> <i class="fa-brands fa-linkedin-in "></i></i></a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3  col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img19.jpg" class="card-img-top" alt="Amely Hunter">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Amely Hunter</h5>
+          <p class="card-text">Florist</p>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f "></i></a>
+            <a href=""> <i class="fa-brands fa-twitter "></i></i></a>
+            <a href=""> <i class="fa-brands fa-linkedin-in "></i></i></a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="card col-xl-3 col-lg-6 col-md-6  col-sm-12 " style="width: 19rem;">
+        <div class="img-container position-relative">
+          <img src="assets\imges\img20.jpg" class="card-img-top" alt="Amber Green">
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Amber Green</h5>
+          <p class="card-text">Founder</p>
+          <div class="icons">
+            <a href=""><i class="fa-brands fa-facebook-f "></i></a>
+            <a href=""> <i class="fa-brands fa-twitter "></i></i></a>
+            <a href=""> <i class="fa-brands fa-linkedin-in "></i></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec7">
+    <div class="gallery  d-flex justify-content-center align-items-center flex-wrap ">
+      <img src="assets\imges\img21.jpg" alt="" class="  col-lg-3 col-md-6 col-sm-12 " style="height: 19rem;">
+      <img src="assets\imges\img22.jpg" alt="" class="col-lg-3 col-md-6 col-sm-12 " style="height: 19rem;">
+      <img src="assets\imges\img23.jpg" alt="" class="col-lg-3 col-md-6 col-sm-12 " style="height: 19rem;">
+      <img src="assets\imges\img24.jpg" alt="" class="col-lg-3 col-md-6 col-sm-12 " style="height: 19rem;">
+    </div>
+    <div class="newsletter container d-flex justify-content-center align-items-center flex-wrap ">
+      <div class="row">
+        <div class="col-xl-12 col-md-12 col-sm-12  text-center mb-4">
+          <h2 class="mb-4">Subscribe to our Newsletter</h2>
+          <p class="mb-4">Get all the latest information on Events, Sales and Offers. Sign up for newsletter today.</p>
+        </div>
+        <div class="col-xl-12 col-md-12 col-sm-12 ">
+          <form class="d-flex">
+            <input class="form-control me-2" type="search" placeholder="Enter your email address" aria-label="Search">
+            <button class="btn-subscribe " type="submit">SUBSCRIBE</button>
+          </form>
+        </div>
+      </div>
+
+  </section>
+
+
+
+  <script src="assets\script\popper.min.js"></script>
+  <script src="assets\script\bootstrap.min.js"></script>
+  <script src="assets\script\main.js"></script>
+</body>
+
+</html>
